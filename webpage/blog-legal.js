@@ -76,3 +76,8 @@ function closeLegal(){
   document.body.style.overflow = '';
 }
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLegal(); });
+
+// Footer links have real hrefs (#privacy, #impressum), so they also work when shared or opened in a new tab
+function legalFromHash(){ var h = location.hash.slice(1); if (h === 'privacy' || h === 'impressum') openLegal(h); }
+legalFromHash();
+window.addEventListener('hashchange', legalFromHash);

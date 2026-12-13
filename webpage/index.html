@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mateusz Woźniak · Platform Developer, Switzerland</title>
+<title>Mateusz Woźniak · Platform Engineer, Switzerland</title>
 <meta name="description" content="Plattformentwickler EFZ (2027) in Switzerland. Azure AZ-104 certified. Proxmox, Docker, Kubernetes, Windows Server.">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="blog.css">
@@ -12,7 +12,7 @@
 <script src="stickman.js" defer></script>
 <link rel="canonical" href="https://lootregen.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mateusz Woźniak · Platform Developer, Switzerland">
+<meta property="og:title" content="Mateusz Woźniak · Platform Engineer, Switzerland">
 <meta property="og:description" content="Plattformentwickler EFZ (2027) in Switzerland. Azure AZ-104 certified. Proxmox, Docker, Kubernetes, Windows Server.">
 <meta property="og:url" content="https://lootregen.com/">
 <meta property="og:image" content="https://lootregen.com/og-image.png">
@@ -40,7 +40,7 @@
 <p class="lead"><span class="lang-en">I'm 19 and in the last year of my apprenticeship as a Plattformentwickler EFZ. At work I look after Windows servers, build Azure infrastructure with Terraform and handle 2nd-level tickets. At home I run a three-node Proxmox cluster with Kubernetes on three laptops, mostly so I can break things where nobody gets a phone call at 3 AM. I passed AZ-104, and from August 2027 I'm looking for my first full-time job as a Platform, DevOps or Cloud Engineer.</span><span class="lang-de">Ich bin 19 und im letzten Lehrjahr als Plattformentwickler EFZ. Im Betrieb kümmere ich mich um Windows-Server, baue Azure-Infrastruktur mit Terraform und bearbeite 2nd-Level-Tickets. Zu Hause läuft bei mir ein Proxmox-Cluster mit Kubernetes auf drei Laptops, vor allem damit ich Dinge kaputt machen kann, ohne dass jemand um 3 Uhr nachts angerufen wird. AZ-104 habe ich bestanden, und ab August 2027 suche ich meine erste Festanstellung als Platform, DevOps oder Cloud Engineer.</span><span class="lang-pl">Mam 19 lat i jestem na ostatnim roku nauki zawodu Plattformentwickler EFZ. W pracy dbam o serwery Windows, stawiam infrastrukturę Azure w Terraformie i rozwiązuję zgłoszenia w 2. linii. W domu mam klaster Proxmox z Kubernetesem na trzech laptopach, głównie po to, żeby psuć rzeczy tam, gdzie nikt nie dostaje telefonu o 3 w nocy. Zdałem AZ-104, a od sierpnia 2027 szukam pierwszej pracy na pełen etat jako Platform, DevOps lub Cloud Engineer.</span></p>
 <div class="links">
 <a class="btn" href="cv.html"><span class="lang-en">Read my CV</span><span class="lang-de">Zum Lebenslauf</span><span class="lang-pl">Zobacz CV</span></a>
-<a href="mailto:info@lootregen.com">info@lootregen.com</a>
+<a href="mailto:mateusz@lootregen.com">mateusz@lootregen.com</a>
 <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedIn</a>
 <a href="https://github.com/Lootregenit" target="_blank" rel="noopener">GitHub</a>
 </div>
@@ -53,8 +53,16 @@
 <ul class="plain">
 <li><span class="lang-en">Last year of my apprenticeship (EFZ). Final exams in August 2027.</span><span class="lang-de">Letztes Lehrjahr (EFZ). Abschlussprüfungen im August 2027.</span><span class="lang-pl">Ostatni rok nauki zawodu (EFZ). Egzaminy końcowe w sierpniu 2027.</span></li>
 <li><span class="lang-en">Learning for the CKA (Certified Kubernetes Administrator). Lots of kubectl.</span><span class="lang-de">Ich lerne für die CKA (Certified Kubernetes Administrator). Viel kubectl.</span><span class="lang-pl">Uczę się do CKA (Certified Kubernetes Administrator). Dużo kubectla.</span></li>
-<li><span class="lang-en">Running my <a href="homelab.html">homelab</a> from code. The rebuild is done: Azure DevOps pipelines make every change, and this site runs on it.</span><span class="lang-de">Mein <a href="homelab.html">Homelab</a> läuft aus Code. Der Neuaufbau ist fertig: Azure-DevOps-Pipelines machen jede Änderung, und diese Website läuft darauf.</span><span class="lang-pl">Mój <a href="homelab.html">homelab</a> działa z kodu. Przebudowa jest gotowa: każdą zmianę robią pipeline'y Azure DevOps, a ta strona na nim działa.</span></li>
+<li><span class="lang-en">Running my <a href="homelab.html">homelab</a> from code. The rebuild is done: Azure DevOps (CI) + Flux (GitOps) make every change, and this site runs on it.</span><span class="lang-de">Mein <a href="homelab.html">Homelab</a> läuft aus Code. Der Neuaufbau ist fertig: Azure DevOps (CI) + Flux (GitOps) machen jede Änderung, und diese Website läuft darauf.</span><span class="lang-pl">Mój <a href="homelab.html">homelab</a> działa z kodu. Przebudowa jest gotowa: każdą zmianę robią Azure DevOps (CI) + Flux (GitOps), a ta strona na nim działa.</span></li>
 <li><span class="lang-en">Writing about my homelab on the <a href="blog.html">blog</a>, including the parts that broke</span><span class="lang-de">Ich schreibe im <a href="blog.html">Blog</a> über mein Homelab, auch über das, was kaputtging</span><span class="lang-pl">Piszę na <a href="blog.html">blogu</a> o swoim homelabie, także o tym, co się zepsuło</span></li>
+</ul>
+</section>
+<section class="block narrow" data-screen-label="Projects">
+<h2><span class="lang-en">Projects</span><span class="lang-de">Projekte</span><span class="lang-pl">Projekty</span></h2>
+<ul class="plain">
+<li><span class="lang-en"><b>3D-Printly</b>: web app with Apache, a Node.js API and MariaDB on my K3s cluster, deployed by GitHub Actions + Flux. <a href="https://printly.lootregen.com" target="_blank" rel="noopener">printly.lootregen.com</a> · <a href="https://github.com/Lootregenit/printly-stack" target="_blank" rel="noopener">GitHub</a></span><span class="lang-de"><b>3D-Printly</b>: Web-App mit Apache, Node.js-API und MariaDB auf meinem K3s-Cluster, Deployment per GitHub Actions + Flux. <a href="https://printly.lootregen.com" target="_blank" rel="noopener">printly.lootregen.com</a> · <a href="https://github.com/Lootregenit/printly-stack" target="_blank" rel="noopener">GitHub</a></span><span class="lang-pl"><b>3D-Printly</b>: aplikacja webowa z Apache, API w Node.js i MariaDB na moim klastrze K3s, wdrażana przez GitHub Actions + Flux. <a href="https://printly.lootregen.com" target="_blank" rel="noopener">printly.lootregen.com</a> · <a href="https://github.com/Lootregenit/printly-stack" target="_blank" rel="noopener">GitHub</a></span></li>
+<li><span class="lang-en"><b>LernRAG</b>: study assistant that answers only from course material, with the document and page as the source. FastAPI, PostgreSQL, Qdrant on K3s. <a href="https://github.com/Lootregenit/LernRAG" target="_blank" rel="noopener">GitHub</a></span><span class="lang-de"><b>LernRAG</b>: Lernassistent, der nur aus Kursunterlagen antwortet, mit Dokument und Seite als Quelle. FastAPI, PostgreSQL, Qdrant auf K3s. <a href="https://github.com/Lootregenit/LernRAG" target="_blank" rel="noopener">GitHub</a></span><span class="lang-pl"><b>LernRAG</b>: asystent do nauki, który odpowiada tylko na podstawie materiałów z kursu, podając dokument i stronę jako źródło. FastAPI, PostgreSQL, Qdrant na K3s. <a href="https://github.com/Lootregenit/LernRAG" target="_blank" rel="noopener">GitHub</a></span></li>
+<li><span class="lang-en"><a href="homelab.html">Homelab</a>: three-node Proxmox cluster with HA K3s, everything from code.</span><span class="lang-de"><a href="homelab.html">Homelab</a>: Proxmox-Cluster mit drei Nodes und HA-K3s, alles aus Code.</span><span class="lang-pl"><a href="homelab.html">Homelab</a>: trzywęzłowy klaster Proxmox z HA K3s, wszystko z kodu.</span></li>
 </ul>
 </section>
 <section class="block narrow" data-screen-label="Recent writing">
@@ -65,12 +73,12 @@
 </section>
 <section class="block narrow" id="contact" data-screen-label="Contact">
 <h2><span class="lang-en">Contact</span><span class="lang-de">Kontakt</span><span class="lang-pl">Kontakt</span></h2>
-<p><span class="lang-en">Email works best: <a href="mailto:info@lootregen.com">info@lootregen.com</a>. You can also find me on <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedIn</a>.</span><span class="lang-de">Am schnellsten erreichst du mich per E-Mail: <a href="mailto:info@lootregen.com">info@lootregen.com</a>. Du findest mich auch auf <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedIn</a>.</span><span class="lang-pl">Najszybciej skontaktujesz się ze mną mailowo: <a href="mailto:info@lootregen.com">info@lootregen.com</a>. Jestem też na <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedInie</a>.</span></p>
+<p><span class="lang-en">Email works best: <a href="mailto:mateusz@lootregen.com">mateusz@lootregen.com</a>. You can also find me on <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedIn</a>.</span><span class="lang-de">Am schnellsten erreichst du mich per E-Mail: <a href="mailto:mateusz@lootregen.com">mateusz@lootregen.com</a>. Du findest mich auch auf <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedIn</a>.</span><span class="lang-pl">Najszybciej skontaktujesz się ze mną mailowo: <a href="mailto:mateusz@lootregen.com">mateusz@lootregen.com</a>. Jestem też na <a href="https://www.linkedin.com/in/mateusz-miros%C5%82aw-wo%C5%BAniak-36600b309/" target="_blank" rel="noopener">LinkedInie</a>.</span></p>
 </section>
 </main>
 <footer>
 <p>© 2026 Mateusz Woźniak · <span class="lang-en">Made in Switzerland</span><span class="lang-de">Gemacht in der Schweiz</span><span class="lang-pl">Zrobione w Szwajcarii</span></p>
-<div class="footer-links"><a onclick="openLegal('privacy')"><span class="lang-en">Privacy Policy</span><span class="lang-de">Datenschutz</span><span class="lang-pl">Polityka prywatności</span></a><a onclick="openLegal('impressum')">Impressum</a></div>
+<div class="footer-links"><a href="#privacy" onclick="openLegal('privacy');return false"><span class="lang-en">Privacy Policy</span><span class="lang-de">Datenschutz</span><span class="lang-pl">Polityka prywatności</span></a><a href="#impressum" onclick="openLegal('impressum');return false">Impressum</a></div>
 </footer>
 </body>
 </html>
