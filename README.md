@@ -8,7 +8,7 @@
 [![Proxmox](https://img.shields.io/badge/Proxmox-VE%209-E57000?logo=proxmox&logoColor=white)](https://www.proxmox.com/)
 [![Flux](https://img.shields.io/badge/Flux-GitOps-5468FF?logo=flux&logoColor=white)](https://fluxcd.io/)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-Tunnel-F38020?logo=cloudflare&logoColor=white)](https://www.cloudflare.com/products/tunnel/)
-[![nginx](https://img.shields.io/badge/nginx-unprivileged-009639?logo=nginx&logoColor=white)](https://hub.docker.com/r/nginxinc/nginx-unprivileged)
+[![nginx](https://img.shields.io/badge/nginx-unprivileged-009639?logo=nginx&logoColor=white)](https://hub.docker.com/r/nginx/nginx-unprivileged)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 [**🔗 lootregen.com**](https://lootregen.com)
